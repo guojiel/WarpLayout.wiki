@@ -10,6 +10,19 @@ Welcome to the WarpLayout wiki!
 
 ![](https://github.com/guojiel/WarpLayout/blob/master/imges/image2.png)
 
+gradle集成：
+
+	allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
+	}
+
+	dependencies {
+	        implementation 'com.github.guojiel:WarpLayout:1.0.3'
+	}
+
 用法示例：
 
         <com.guojiel.library.WarpHLayout
